@@ -31,7 +31,7 @@ Python · FastAPI · SQL · Git · Docker
 | Project | Area |
 | --- | --- |
 | BusinessFlow | Software Development |
-| SmartDocs | Document Automation |
-| IndustrialWatch | Industrial Monitoring |
+| SmartDocs AI | Document Processing & AI Automation |
+| SmartSupport AI | AI-powered Knowledge Assistant |
 
 *Portfolio under development.*
