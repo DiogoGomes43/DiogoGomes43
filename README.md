@@ -10,8 +10,6 @@ I'm a Computer Engineering student at the Polytechnic Institute of Bragança, in
 
 Currently building practical projects and developing my technical skills.
 
-**Seeking a curricular internship starting in February 2027.**
-
 ## Technologies I've worked with
 
 <p>
