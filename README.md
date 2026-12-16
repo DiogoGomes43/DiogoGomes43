@@ -1,12 +1,12 @@
 # Hi, I'm Diogo Gomes 👋
 
-**Computer Engineering Student | IPB**
+**Computer Engineering Student | UPB**
 
 📍 Bragança, Portugal
 
 ## About me
 
-I'm a Computer Engineering student at the Polytechnic Institute of Bragança, interested in software development, artificial intelligence and automation.
+I'm a Computer Engineering student at the Polytechnic University of Bragança, interested in software development, artificial intelligence and automation.
 
 Currently building practical projects and developing my technical skills.
 
