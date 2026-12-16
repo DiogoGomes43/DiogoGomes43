@@ -26,6 +26,10 @@ HTML · CSS · JavaScript · PHP · React Native
 
 Python · FastAPI · SQL · Git · Docker
 
+## Academic project
+
+**+Active (2024–2025)** — Mobile application prototype for active aging, developed during my CTeSP curricular internship. React Native, TypeScript, Expo, NestJS and MySQL. The source is being reviewed for portfolio publication.
+
 ## Upcoming projects
 
 | Project | Area |
