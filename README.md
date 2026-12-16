@@ -4,6 +4,8 @@
 
 📍 Bragança, Portugal
 
+[LinkedIn](https://www.linkedin.com/in/diogogomes43/)
+
 ## About me
 
 I'm a Computer Engineering student at the Polytechnic University of Bragança, interested in software development, artificial intelligence and automation.
