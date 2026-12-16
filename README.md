@@ -28,7 +28,7 @@ Python · FastAPI · SQL · Git · Docker
 
 ## Academic project
 
-**+Active (2024–2025)** — Mobile application prototype for active aging, developed during my CTeSP curricular internship. React Native, TypeScript, Expo, NestJS and MySQL. The source is being reviewed for portfolio publication.
+**[+Active (2024–2025)](https://github.com/DiogoGomes43/active-plus)** — Mobile application prototype for active aging, developed during my CTeSP curricular internship. React Native, TypeScript, Expo, NestJS and MySQL. The repository includes source code, setup instructions and documented limitations.
 
 ## Upcoming projects
 
