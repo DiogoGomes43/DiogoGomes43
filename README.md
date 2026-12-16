@@ -2,8 +2,6 @@
 
 Computer Engineering student at UPB.
 
-Interested in software development and AI.
-
 📍 Bragança, Portugal
 
 ## Technologies I've worked with
